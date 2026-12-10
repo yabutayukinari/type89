@@ -28,7 +28,7 @@
   },
   "overrides": {
     "@babel/core": "^7.29.6",
-    "ws": "^8.21.1",
+    "ws": "^8.23.2",
     "engine.io-client": "^6.6.6",
     "form-data": "^4.0.6",
     "js-yaml": "^4.3.2",
