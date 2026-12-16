@@ -26,6 +26,8 @@
   <rule ref="rulesets/naming.xml">
     <exclude name="ShortVariable" />
     <exclude name="ShortMethodName" />
+    <!-- PHPMD 3.0 で追加された規則。PHPUnit の snake_case のテスト名 (test_foo_bar) が上限 40 文字を超えやすいため外す。 -->
+    <exclude name="LongMethodName" />
   </rule>
   <rule ref="rulesets/codesize.xml/TooManyMethods">
     <properties>
