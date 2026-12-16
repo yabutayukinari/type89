@@ -9,9 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "axios": "^1.18.1",
+    "axios": "^1.22.0",
     "laravel-echo": "^2.3.4",
-    "next": "16.3.3",
+    "next": "^16.5.2",
     "pusher-js": "^8.5.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
@@ -22,20 +22,20 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "^16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
   "overrides": {
     "@babel/core": "^7.29.6",
-    "ws": "^8.21.1",
+    "ws": "^8.23.2",
     "engine.io-client": "^6.6.6",
     "form-data": "^4.0.6",
     "js-yaml": "^4.3.2",
     "brace-expansion": "^5.0.8",
     "minimatch": "^10.2.5",
     "postcss": "^8.5.23",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.5",
     "nanoid": "^3.3.18"
   }
 }
